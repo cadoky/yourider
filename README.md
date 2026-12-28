@@ -2,7 +2,7 @@
 
 Müzik grupları için sahne planı ve teknik rider hazırlama uygulaması. Eski adı Sahne Rider.
 
-Kurulum dosyaları [Releases](https://github.com/cadoky/sahne-rider-releases/releases/latest) sayfasında.
+Kurulum dosyaları [Releases](https://github.com/cadoky/yourider/releases/latest) sayfasında.
 
 Uygulama imzasız olduğu için ilk açılışta uyarı çıkabilir:
 
