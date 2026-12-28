@@ -1,6 +1,6 @@
-# Sahne Rider
+# YouRider
 
-Müzik grupları için sahne planı ve teknik rider hazırlama uygulaması.
+Müzik grupları için sahne planı ve teknik rider hazırlama uygulaması. Eski adı Sahne Rider.
 
 Kurulum dosyaları [Releases](https://github.com/cadoky/sahne-rider-releases/releases/latest) sayfasında.
 
